@@ -5,7 +5,7 @@ Welcome to the COMP353 wiki!
 ### Step 1: Install MAMP for your OS
 link: [MAMP](https://www.mamp.info/en/windows/)
 
-### Step 2: Move all php files to MAMP/htdocs
+### Step 2: Move all php/css/html files to MAMP/htdocs
 
 ### Step 3: Run MAMP and turn on the servers
 
