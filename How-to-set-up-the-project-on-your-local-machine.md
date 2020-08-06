@@ -15,5 +15,5 @@ link: [MAMP](https://www.mamp.info/en/windows/)
 ### Step 5: Create a new database titled 'career'
 - Once this is done go to import and import the DB-career mysql file
 
-### Step 6: Access the local server by going to localhost/index.php
+### Step 6: Access the local server by going to http://localhost/index.php
 
