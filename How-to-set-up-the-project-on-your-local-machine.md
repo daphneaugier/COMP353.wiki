@@ -3,7 +3,7 @@ Welcome to the COMP353 wiki!
 # How to set up the project: 
 
 ### Step 1: Install MAMP for your OS
-[MAMP](https://www.mamp.info/en/windows/)
+link: [MAMP](https://www.mamp.info/en/windows/)
 
 ### Step 2: Move all php files to MAMP/htdocs
 
